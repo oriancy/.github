@@ -5,13 +5,12 @@
 [![Website](https://img.shields.io/badge/Website-oriancy.com-0f172a.svg)](https://oriancy.com)
 [![Free Tools Hub](https://img.shields.io/badge/Free%20Tools-oriancy.com%2Ftools-1e3a5f.svg)](https://oriancy.com/tools.html)
 [![StackGuard npm](https://img.shields.io/npm/v/@oriancy/stackguard?label=npm%20%40oriancy%2Fstackguard)](https://www.npmjs.com/package/@oriancy/stackguard)
-[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/oriancy.stackguard?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=oriancy.stackguard)
 [![Open VSX](https://img.shields.io/open-vsx/v/oriancy/stackguard?label=Open%20VSX)](https://open-vsx.org/extension/oriancy/stackguard)
 [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-StackGuard%20Action%20v0.3.3-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/stackguard-security-audit-mcp-n8n-docker-proxy)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.oriancy-16a34a.svg)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.oriancy)
 [![DEV.to](https://img.shields.io/badge/DEV.to-%40oriancy-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/oriancy)
 
-[Website](https://oriancy.com) · [Free Tools Hub](https://oriancy.com/tools.html) · [StackGuard](https://stackguard.oriancy.com) · [StackBlueprint](https://stackblueprint.oriancy.com) · [Apify MCP Store](https://apify.com/oriancy) · [VS Code Marketplace](https://marketplace.visualstudio.com/publishers/oriancy) · [Open VSX](https://open-vsx.org/namespace/oriancy) · [DEV.to](https://dev.to/oriancy) · [YouTube (@stackblueprint-hq)](https://www.youtube.com/@stackblueprint-hq) · `support@oriancy.com`
+[Website](https://oriancy.com) · [Free Tools Hub](https://oriancy.com/tools.html) · [StackGuard](https://stackguard.oriancy.com) · [StackBlueprint](https://stackblueprint.oriancy.com) · [Apify MCP Store](https://apify.com/oriancy) · [Open VSX](https://open-vsx.org/namespace/oriancy) · [DEV.to](https://dev.to/oriancy) · [YouTube (@stackblueprint-hq)](https://www.youtube.com/@stackblueprint-hq) · `support@oriancy.com`
 
 ---
 
@@ -19,7 +18,7 @@
 
 | Product | Version / Scope | Live Channels |
 | :--- | :--- | :--- |
-| [**StackGuard**](https://github.com/oriancy/stackguard) | `v0.3.3` — **74 local AST rules** for MCP (`mcp.json`), n8n workflows, Docker Compose, Caddyfile & Traefik, Auto-Fix Diff, SARIF 2.1.0 & SHA-256 audit reports | [Browser Checker](https://stackguard.oriancy.com/checker.html) · [Docs](https://stackguard.oriancy.com) · [VS Code](https://marketplace.visualstudio.com/items?itemName=oriancy.stackguard) · [Open VSX](https://open-vsx.org/extension/oriancy/stackguard) · [npm](https://www.npmjs.com/package/@oriancy/stackguard) · [Homebrew](https://github.com/oriancy/homebrew-tap) |
+| [**StackGuard**](https://github.com/oriancy/stackguard) | `v0.3.3` — **74 local AST rules** for MCP (`mcp.json`), n8n workflows, Docker Compose, Caddyfile & Traefik, Auto-Fix Diff, SARIF 2.1.0 & SHA-256 audit reports | [Browser Checker](https://stackguard.oriancy.com/checker.html) · [Docs](https://stackguard.oriancy.com) · [Open VSX](https://open-vsx.org/extension/oriancy/stackguard) · [npm](https://www.npmjs.com/package/@oriancy/stackguard) · [Homebrew](https://github.com/oriancy/homebrew-tap) |
 | [**StackBlueprint**](https://stackblueprint.oriancy.com) | Self-hosted n8n production architecture, hardened MIT starter (`n8n` + Postgres 17 + Redis 7 Queue + Caddy 2), 8 free browser-local TCO/sizing calculators & production kits | [Hub](https://stackblueprint.oriancy.com) · [MIT Starter](https://github.com/oriancy/n8n-production-starter) · [TCO Calculator](https://stackblueprint.oriancy.com/calculator.html) · [YouTube](https://www.youtube.com/@stackblueprint-hq) |
 | [**Oriancy MCP Servers**](https://github.com/oriancy/oriancy-mcp-servers) | **6 Pure-HTTP MCP Actors** on Apify Store: SEC Form D funding signals, EU/FR public tenders (BOAMP/TED), EU/FR KYB/VAT, 6-list sanctions, FR RGE BTP & EU TARIC customs | [Apify Store](https://apify.com/oriancy) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.oriancy) |
 
