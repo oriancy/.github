@@ -5,12 +5,13 @@
 [![Website](https://img.shields.io/badge/Website-oriancy.com-0f172a.svg)](https://oriancy.com)
 [![Demos Hub](https://img.shields.io/badge/Live%20Demos-oriancy.com%2Fdemos-1e3a5f.svg)](https://oriancy.com/demos.html)
 [![StackGuard npm](https://img.shields.io/npm/v/@oriancy/stackguard?label=npm%20%40oriancy%2Fstackguard)](https://www.npmjs.com/package/@oriancy/stackguard)
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/oriancy.stackguard?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=oriancy.stackguard)
 [![Open VSX](https://img.shields.io/open-vsx/v/oriancy/stackguard?label=Open%20VSX)](https://open-vsx.org/extension/oriancy/stackguard)
-[![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-StackGuard%20Action%20v0.3.4-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/stackguard-security-audit-mcp-n8n-docker-proxy)
-[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.oriancy-16a34a.svg)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.oriancy)
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-5%20Servers%20Live-16a34a.svg)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.oriancy)
+[![Glama MCP](https://img.shields.io/badge/Glama.ai-4%2F4%20MCP%20Inspected-0f766e.svg)](https://glama.ai/mcp/servers/oriancy/stackguard)
 [![DEV.to](https://img.shields.io/badge/DEV.to-%40oriancy-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/oriancy)
 
-[Website](https://oriancy.com) · [Demos](https://oriancy.com/demos.html) · [StackGuard](https://stackguard.oriancy.com) · [StackBlueprint](https://stackblueprint.oriancy.com) · [Free n8n Templates](https://stackblueprint.oriancy.com/templates/index.html) · [Apify MCP Store](https://apify.com/oriancy) · [Open VSX](https://open-vsx.org/namespace/oriancy) · [DEV.to](https://dev.to/oriancy) · [YouTube (@stackblueprint-hq)](https://www.youtube.com/@stackblueprint-hq) · `support@oriancy.com`
+[Website](https://oriancy.com) · [Demos](https://oriancy.com/demos.html) · [StackGuard](https://stackguard.oriancy.com) · [StackBlueprint](https://stackblueprint.oriancy.com) · [Free n8n Templates](https://stackblueprint.oriancy.com/templates/index.html) · [Apify MCP Store](https://apify.com/oriancy) · [VS Code](https://marketplace.visualstudio.com/items?itemName=oriancy.stackguard) · [Open VSX](https://open-vsx.org/namespace/oriancy) · [DEV.to](https://dev.to/oriancy) · [YouTube (@stackblueprint-hq)](https://www.youtube.com/@stackblueprint-hq) · `support@oriancy.com`
 
 ---
 
@@ -18,16 +19,16 @@
 
 | Product | Version / Scope | Live Channels |
 | :--- | :--- | :--- |
-| [**StackGuard**](https://github.com/oriancy/stackguard) | `v0.3.4` — **74 local AST rules** for MCP (`mcp.json`), n8n workflows, Docker Compose, Caddy & Traefik, local `--mcp` server, Auto-Fix Diff, SARIF 2.1.0 & SHA-256 reports | [Browser Checker](https://stackguard.oriancy.com/checker.html) · [MCP Server](https://stackguard.oriancy.com/mcp-server.html) · [VS Code / Open VSX](https://open-vsx.org/extension/oriancy/stackguard) · [npm](https://www.npmjs.com/package/@oriancy/stackguard) · [Homebrew](https://github.com/oriancy/homebrew-tap) |
+| [**StackGuard**](https://github.com/oriancy/stackguard) | `v0.4.3` — **74 local AST rules** (TypeScript + native Rust binary) for MCP (`mcp.json`), n8n workflows, Docker Compose, Caddy & Traefik, local `--mcp` server, Auto-Fix Diff, SARIF 2.1.0 & SHA-256 reports | [Browser Checker](https://stackguard.oriancy.com/checker.html) · [VS Code](https://marketplace.visualstudio.com/items?itemName=oriancy.stackguard) · [Open VSX](https://open-vsx.org/extension/oriancy/stackguard) · [npm](https://www.npmjs.com/package/@oriancy/stackguard) · [Glama](https://glama.ai/mcp/servers/oriancy/stackguard) · [Homebrew](https://github.com/oriancy/homebrew-tap) |
 | [**StackBlueprint**](https://stackblueprint.oriancy.com) | Self-hosted n8n production architecture, hardened MIT Compose starter, **5 StackGuard-audited MIT workflow templates**, 8 free browser-local TCO/sizing calculators & production kits | [Hub](https://stackblueprint.oriancy.com) · [5 Free Templates](https://github.com/oriancy/n8n-production-templates) · [MIT Starter](https://github.com/oriancy/n8n-production-starter) · [n8n.io #25052](https://n8n.io/workflows/25052-monitor-self-hosted-n8n-sre-health-with-slack-r2-postgres-and-redis/) · [YouTube](https://www.youtube.com/@stackblueprint-hq) |
-| [**Ledger & Law (`@oriancy/us-tax-2026`)**](https://github.com/oriancy/us-tax-2026) | `v1.0.3` — **Offline 2026 U.S. Tax Engine CLI, stdio MCP Server & iOS v1.2 App** (OBBBA $40.4K SALT cliff, S-Corp QBI §199A + 51 states, Form 1040-ES Safe Harbor & Mega Backdoor Roth) | [97 Free Calculators](https://ledgerandlaw.oriancy.com/) · [iOS App v1.2](https://ledgerandlaw.oriancy.com/ios-app.html) · [npm](https://www.npmjs.com/package/@oriancy/us-tax-2026) |
+| [**Ledger & Law (`@oriancy/us-tax-2026`)**](https://github.com/oriancy/us-tax-2026) | `v1.0.3` — **Offline 2026 U.S. Tax Engine CLI, stdio MCP Server & iOS v1.2 App** (OBBBA $40.4K SALT cliff, S-Corp QBI §199A + 51 states, Form 1040-ES Safe Harbor & Mega Backdoor Roth) | [97 Free Calculators](https://ledgerandlaw.oriancy.com/) · [iOS App v1.2](https://apps.apple.com/us/app/id6844470454) · [npm](https://www.npmjs.com/package/@oriancy/us-tax-2026) · [Glama](https://glama.ai/mcp/servers/oriancy/us-tax-2026) |
 | [**RuleZero Sims**](https://github.com/oriancy/rulezero-motion-vision-sim) | Open-source MuJoCo + Python artificial life & computed evolution physics simulation lab | [Lab Hub](https://rulezerosims.pages.dev/) · [YouTube (@RuleZeroSims)](https://www.youtube.com/@RuleZeroSims) |
-| [**Oriancy MCP Servers**](https://github.com/oriancy/oriancy-mcp-servers) | **6 Pure-HTTP MCP Actors** on Apify Store: SEC Form D, EU/FR public tenders (BOAMP/TED), EU/FR KYB/VAT, 6-list sanctions, FR RGE BTP & EU TARIC customs | [Apify Store](https://apify.com/oriancy) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.oriancy) |
+| [**Oriancy MCP Servers**](https://github.com/oriancy/oriancy-mcp-servers) | **6 Pure-HTTP MCP Actors** on Apify Store + **2 MIT stdio MCP bridges** (`@oriancy/eu-vat-siret-peppol-mcp`, `@oriancy/apify-eu-b2b-mcp`) indexed on Official MCP Registry & Glama.ai | [Apify Store](https://apify.com/oriancy) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.oriancy) · [Glama EU VAT](https://glama.ai/mcp/servers/oriancy/eu-vat-siret-peppol-mcp) · [Glama Apify](https://glama.ai/mcp/servers/oriancy/apify-eu-b2b-mcp) |
 
 ```bash
-# Install StackGuard v0.3.4 locally (CLI + local --mcp server, zero telemetry)
+# Install StackGuard v0.4.3 locally (CLI + local --mcp server, zero telemetry)
 brew install oriancy/tap/stackguard
-npx @oriancy/stackguard@0.3.4 scan .
+npx @oriancy/stackguard@0.4.3 scan .
 ```
 
 ---
@@ -38,7 +39,7 @@ npx @oriancy/stackguard@0.3.4 scan .
 | :--- | :--- | :--- | :--- |
 | **Atlassian Forge** *(Marketplace review)* | **DutyProof · IncidentProof · FreshGuard** | Read-only 0-egress Jira/JSM/Confluence SOC 2, DORA & ISO 27001 apps · MIT kit: [`atlassian-connect-eos-2027-forge-audit-kit`](https://github.com/oriancy/atlassian-connect-eos-2027-forge-audit-kit) | [dutyproof](https://dutyproof.oriancy.com) · [incidentproof](https://incidentproof.oriancy.com) · [freshguard](https://freshguard.oriancy.com) |
 | **Chrome Web Store** *(LIVE)* | **AccessProof** | Local Chrome MV3 WCAG 2.2 AA & EU EAA scanner · MIT kit: [`wcag-eaa-ada-audit-kit`](https://github.com/oriancy/wcag-eaa-ada-audit-kit) | [accessproof.oriancy.com](https://accessproof.oriancy.com) |
-| **HubSpot CRM** *(LIVE)* | **CertiVat EU** | Real-time EU VAT (VIES), INSEE SIRET, BODACC & Peppol guard · MIT MCP: [`eu-vat-siret-peppol-mcp`](https://github.com/oriancy/eu-vat-siret-peppol-mcp) | [certivat.oriancy.com](https://certivat.oriancy.com) |
+| **HubSpot CRM** *(LIVE)* | **CertiVat EU** | Real-time EU VAT (VIES), INSEE SIRET, BODACC & Peppol guard · MIT MCP: [`@oriancy/eu-vat-siret-peppol-mcp`](https://github.com/oriancy/eu-vat-siret-peppol-mcp) | [certivat.oriancy.com](https://certivat.oriancy.com) |
 | **Public Procurement (FR/EU)** *(LIVE)* | **Oriancy Veille Marchés** | Daily BOAMP + TED + DECP v3 tender monitoring · MIT CLI: [`boamp-ted-marches-publics-cli`](https://github.com/oriancy/boamp-ted-marches-publics-cli) | [marches.oriancy.com](https://marches.oriancy.com) |
 | **Shopify EU** *(App Store review)* | **PackProof EU** | EU Packaging EPR, German ZSVR LUCID XML & PPWR DoC · MIT kit: [`eu-ppwr-epr-shopify-audit-kit`](https://github.com/oriancy/eu-ppwr-epr-shopify-audit-kit) | [ppwr.oriancy.com](https://ppwr.oriancy.com) |
 | **Shopify POS** | **ConsignPOS** | Consignment, EU/UK Margin VAT & SHA-256 Livre de Police · MIT CLI: [`eu-margin-vat-livre-de-police-cli`](https://github.com/oriancy/eu-margin-vat-livre-de-police-cli) | [consign.oriancy.com](https://consign.oriancy.com) |
