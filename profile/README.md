@@ -50,3 +50,4 @@ npx @oriancy/stackguard@0.4.3 scan .
 ## Trust & Security Center
 - Zero-egress browser & CLI tooling by default · [oriancy.com/security.html](https://oriancy.com/security.html) · [oriancy.com/llms.txt](https://oriancy.com/llms.txt)
 - Security reports: `security@oriancy.com` · Support: `support@oriancy.com`
+- Verified directories & demos: [oriancy.com/demos.html](https://oriancy.com/demos.html) · [SaaSHub (StackGuard)](https://www.saashub.com/oriancy-stackguard) · [SaaSHub (StackBlueprint)](https://www.saashub.com/stackblueprint-by-oriancy) · [TinyLaunch](https://www.tinylaunch.com/launch/40298-oriancy-stackguard)
